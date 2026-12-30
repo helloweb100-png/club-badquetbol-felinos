@@ -466,6 +466,18 @@
     });
   });
 
+  /* ---------- Videos del club: sin sonido y solo corren cuando se ven ---------- */
+  safe('videos', () => {
+    const vids = $$('video[data-lazyplay]');
+    if (!vids.length || reduce) return;
+    const go = v => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+    if (!('IntersectionObserver' in window)) { vids.forEach(go); return; }
+    const io = new IntersectionObserver(es => {
+      es.forEach(e => { if (e.isIntersecting) go(e.target); else e.target.pause(); });
+    }, { threshold: .15 });
+    vids.forEach(v => { v.muted = true; io.observe(v); });
+  });
+
   /* ---------- S7 La cancha: imagen que se abre ---------- */
   safe('cancha', () => {
     const box = $('#cancha'), media = $('#expMedia'), img = $('#expImg');
