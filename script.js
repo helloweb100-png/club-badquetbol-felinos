@@ -171,7 +171,7 @@
   /* ---------- Riel de puntos ---------- */
   safe('riel', () => {
     const rail = $('#rail'); if (!rail) return;
-    const items = [['inicio', 'Inicio'], ['club', 'El club'], ['categorias', 'Categorías'], ['ramas', 'Ramas'], ['numeros', 'Números'], ['metodo', 'Método'], ['cancha', 'La cancha'], ['ruta', 'Primer paso'], ['vida', 'Vida de felino'], ['ubicacion', 'Ubicación'], ['faq', 'Preguntas'], ['contacto', '¡A la cancha!']];
+    const items = [['inicio', 'Inicio'], ['club', 'El club'], ['mision', 'Misión y visión'], ['categorias', 'Categorías'], ['ramas', 'Ramas'], ['numeros', 'Números'], ['metodo', 'Método'], ['cancha', 'La cancha'], ['ruta', 'Primer paso'], ['vida', 'Vida de felino'], ['ubicacion', 'Ubicación'], ['faq', 'Preguntas'], ['contacto', '¡A la cancha!']];
     const secs = [];
     items.forEach(([id, label]) => {
       const el = document.getElementById(id); if (!el) return;

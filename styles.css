@@ -63,7 +63,7 @@ h3{font-family:var(--f-d);font-weight:900;text-transform:uppercase;letter-spacin
 .sec--cream2{background:var(--cream-2);color:var(--ink)}
 .sec--dark::after,.sec--navy::after{content:"";position:absolute;inset:0;background:var(--grain);opacity:.06;pointer-events:none;mix-blend-mode:overlay}
 .cut::before{content:"";position:absolute;left:0;right:0;top:-1px;height:var(--cut);background:var(--prev,transparent);clip-path:polygon(0 0,100% 0,0 100%);z-index:4;pointer-events:none}
-.metodo.cut::before,.vida.cut::before,.final.cut::before{clip-path:polygon(0 0,100% 0,100% 100%)}
+.metodo.cut::before,.vida.cut::before,.final.cut::before,.ladder.cut::before{clip-path:polygon(0 0,100% 0,100% 100%)}
 
 /* ---------- Botones ---------- */
 .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.6em;padding:16px 28px;border-radius:999px;border:2px solid transparent;font:800 1rem/1.15 var(--f-b);text-align:center;isolation:isolate;overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .3s,color .3s;will-change:transform}
@@ -216,6 +216,14 @@ h1{font:900 clamp(3.6rem,17vw,12rem)/.84 var(--f-d);letter-spacing:-.01em;text-t
 .ring svg{width:100%;height:100%;overflow:visible}
 .ring__spin{transform-origin:200px 200px;animation:spin 30s linear infinite}
 .ring text{font:700 26px var(--f-d);letter-spacing:.2em;fill:var(--navy-800)}
+
+/* ---------- S2b Misión, visión y objetivo ---------- */
+.mvo__grid{display:grid;gap:18px;margin-top:44px;max-width:1200px;margin-inline:auto}
+.mvo__card{position:relative;overflow:hidden;padding:34px 26px 28px;border-radius:24px;background:rgba(255,255,255,.06);border:1px solid rgba(191,214,246,.28)}
+.mvo__card::before{content:"";position:absolute;left:0;top:0;width:100%;height:5px;background:linear-gradient(90deg,var(--orange),var(--gold))}
+.mvo__n{position:absolute;right:16px;top:8px;font:900 6rem/1 var(--f-d);color:transparent;-webkit-text-stroke:2px var(--gold);opacity:.22;pointer-events:none}
+.mvo__card h3{position:relative;font-size:clamp(2.2rem,7vw,3rem);color:var(--gold);margin-bottom:14px}
+.mvo__card p{position:relative;font-size:1.05rem;line-height:1.6;color:rgba(245,247,255,.9)}
 
 /* ---------- S3 Categorías ---------- */
 .sec.ladder{padding:0}
@@ -383,6 +391,13 @@ h1{font:900 clamp(3.6rem,17vw,12rem)/.84 var(--f-d);letter-spacing:-.01em;text-t
 .hours{padding:18px 20px;border-radius:16px;border:2px dashed var(--navy-800);margin-bottom:26px}
 .hours b{font:900 1.1rem var(--f-d);letter-spacing:.08em;color:var(--navy-800)}
 .hours p{color:var(--ink-soft);margin-top:4px}
+.hours__sede{margin-top:14px}
+.hours__sede+.hours__sede{padding-top:14px;border-top:1px dashed rgba(12,29,102,.3)}
+.hours h3{font-size:1.2rem;line-height:1.1;color:var(--ink)}
+.hours .hours__d{font:500 .72rem/1.4 var(--f-m);letter-spacing:.12em;text-transform:uppercase;color:var(--navy-800);margin:6px 0 8px}
+.hours ul{display:grid;gap:6px}
+.hours li{display:flex;justify-content:space-between;gap:12px;font-weight:700;color:var(--ink)}
+.hours li span{font-weight:500;color:var(--ink-soft)}
 .ubic__cta{display:flex;flex-wrap:wrap;gap:12px}
 
 /* ---------- S11 FAQ ---------- */
@@ -499,6 +514,7 @@ details[open] .faq__x{transform:rotate(135deg);background:var(--orange)}
   .split:has(.panel:hover) .panel:not(:hover){filter:brightness(.62)}
   .panel__word{font-size:clamp(5rem,12vw,13rem)}
   .leds{grid-template-columns:repeat(4,1fr)}
+  .mvo__grid{grid-template-columns:repeat(3,1fr);gap:22px}
   .route__line{left:50%;margin-left:-1px}
   .route__fill{left:-1px}
   .route__ball{left:1px}
